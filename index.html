@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello My Love!</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <section id="gate-page" class="page active">
+        <div class="content-box">
+            <img src="placeholder_bear.png" alt="Cute Bear Drawing" class="intro-icon">
+            <h1>Hello <span class="accent-text">MY Love!</span></h1>
+            <p>do you want to see your gift?</p>
+            <div class="button-group">
+                <button onclick="navigate('gift-menu')" class="yes-button">YES PLEASE</button>
+                <button onclick="showRejectionMessage()" class="no-button">NO THANKS</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="rejection-page" class="page hidden">
+        <div class="content-box">
+            <img src="placeholder_crying_icon.png" alt="Crying Icon" class="intro-icon">
+            <h1 class="accent-text">I promise you'll like it</h1>
+            <button onclick="navigate('gate-page')" class="yes-button try-again-button">TRY AGAIN</button>
+        </div>
+    </section>
+
+    <section id="gift-menu" class="page hidden">
+        <h1>THESE ARE FOR YOU!</h1>
+        <p>I hope you love it, I love you!</p>
+        <div class="gift-grid">
+            <div class="gift-item" onclick="navigate('f1-gift')">
+                <i class="fas fa-flag-checkered"></i> 
+            </div>
+            <div class="gift-item" onclick="navigate('tulips-gift')">
+                <i class="fas fa-box-open"></i> 
+            </div>
+            <div class="gift-item" onclick="navigate('memories-gift')">
+                <i class="fas fa-lock"></i> 
+            </div>
+            <div class="gift-item" onclick="navigate('letter-gift')">
+                <i class="fas fa-envelope-open-text"></i> 
+            </div>
+        </div>
+        <button onclick="navigate('gate-page')" class="back-button">Back</button>
+    </section>
+
+    <section id="f1-gift" class="page hidden f1-theme">
+        <div class="f1-content">
+            <div class="f1-popout">
+                <img src="placeholder_max_verstappen.png" alt="Max Verstappen" class="f1-driver-img"> 
+                <div class="f1-message">
+                    <p class="f1-text">
+                        "Damn dude i guess Hind really kidnapped me for your birthday....Anyway not that I regret anything because i got to meet an amazing person like you and Hey! Let's race together one day"
+                    </p>
+                </div>
+            </div>
+
+            <div class="race-car-placeholder">
+                <p>🏎️</p>
+            </div>
+
+            <div class="bouncing-balls-container" id="bouncing-balls-area">
+                <div class="bouncing-ball" id="ball1" style="background-color: #d1132a;"></div> 
+                <div class="bouncing-ball" id="ball2" style="background-color: #ffe800;"></div> 
+                <div class="bouncing-ball" id="ball3" style="background-color: #030d32;"></div> 
+                <div class="bouncing-ball" id="ball4" style="background-color: #ffffff;"></div> 
+            </div>
+        </div>
+        <button onclick="navigate('gift-menu')" class="back-button f1-back-button">Back to Gifts</button>
+    </section>
+
+    <section id="tulips-gift" class="page hidden">
+        <div class="flower-card">
+            <img src="placeholder_tulips.png" alt="Tulip Bouquet" class="tulips-img">
+            <h2>TULIPS</h2>
+            <h3>your favorite flower</h3>
+            
+            <div class="message-bubble bubble-1">
+                <p>💡 **A man should receive a bouquet too and this is yours**</p>
+            </div>
+            <div class="message-bubble bubble-2">
+                <p>💡 **Symbol of love like the love i have for u**</p>
+            </div>
+            <div class="message-bubble bubble-3">
+                <p>💡 **May you bloom each day like them**</p>
+            </div>
+            <div class="message-bubble bubble-4">
+                <p>💡 **Your favorite flowers for my favorite hooman**</p>
+            </div>
+
+        </div>
+        <button onclick="navigate('gift-menu')" class="back-button">Back to Gifts</button>
+    </section>
+
+    <section id="memories-gift" class="page hidden lock-theme">
+        <h2>🔒 Happy Birthday honey 🔒</h2>
+        <p>I brought those sl'ves to sing for u :))</p>
+        
+        <div class="memory-video-container">
+    <video controls loop preload="auto" width="100%" height="100%">
+        <source src="memory_video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+   </div>
+        </div>
+
+        <div class="memory-images-grid">
+            <img src="placeholder_memory_1.jpg" alt="Memory Photo 1" class="memory-img">
+            <img src="placeholder_memory_2.jpg" alt="Memory Photo 2" class="memory-img">
+            <img src="placeholder_memory_3.jpg" alt="Memory Photo 3" class="memory-img">
+            <img src="placeholder_memory_4.jpg" alt="Memory Photo 4" class="memory-img">
+        </div>
+
+        <button onclick="navigate('gift-menu')" class="back-button">Back to Gifts</button>
+    </section>
+
+    <section id="letter-gift" class="page hidden">
+        <div class="letter-box">
+            <div class="letter-content">
+                <h1 class="accent-text">HAPPIEST BIRTHDAY, MY LOVE!</h1>
+                <p>
+                    [**💡 Start your customized message here**]
+                </p>
+                <p>
+                   Today is such a celebration for me too, because i was lucky enough that you were born <3 took you to long i survived 2 months without you hehe.You brought so much warmth and light in my little life, i hope you know how amazing and special you are.
+                </p>
+                <p>
+                    You make the ordinary feel special, simply by being in it.I'm beyond proud of the person you became while surviving your internal hardships,I'm truly here for you not only for your happy moments but also when you feel down i'll gladly listen :). I love you more than words can say, I'll be here always looking after your mental and physical wellbeing. Happy Birthday, my love you are truly one of a kind.
+                </p>
+                <p class="signature">
+                    Sincerely,<br>
+                    Your Hindo :).
+                </p>
+                <div class="signature-line"></div>
+            </div>
+        </div>
+        <button onclick="navigate('gift-menu')" class="back-button">Back to Gifts</button>
+    </section>
+
+
+    <script>
+        // Array to store the animation loop for the balls
+        let animationFrameId = null; 
+
+        // 1. Navigation Function
+        function navigate(targetId) {
+            // Stop the ball animation when leaving the F1 page
+            if (animationFrameId) {
+                cancelAnimationFrame(animationFrameId);
+                animationFrameId = null;
+            }
+
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.add('hidden');
+                page.classList.remove('active');
+            });
+            document.getElementById(targetId).classList.remove('hidden');
+            document.getElementById(targetId).classList.add('active');
+
+            // Start the ball animation when entering the F1 page
+            if (targetId === 'f1-gift') {
+                startBouncingBalls();
+            }
+        }
+
+        // 2. "No Thanks" Handler
+        function showRejectionMessage() {
+            navigate('rejection-page');
+        }
+
+        // 3. Initial Load
+        document.addEventListener('DOMContentLoaded', () => {
+            navigate('gate-page');
+        });
+
+
+        // 4. Bouncing Balls Logic
+        const BALLS = [
+            { id: 'ball1', x: 50, y: 50, dx: 2, dy: 3 },
+            { id: 'ball2', x: 100, y: 150, dx: -3, dy: 2 },
+            { id: 'ball3', x: 200, y: 100, dx: 4, dy: -1 },
+            { id: 'ball4', x: 300, y: 200, dx: -2, dy: -3 }
+        ];
+        const BALL_SIZE = 60; // Must match CSS
+
+        function updateBallPosition(ball, containerRect) {
+            ball.x += ball.dx;
+            ball.y += ball.dy;
+
+            // Check for right/left wall collision
+            if (ball.x + BALL_SIZE > containerRect.width || ball.x < 0) {
+                ball.dx *= -1; 
+            }
+
+            // Check for bottom/top wall collision
+            if (ball.y + BALL_SIZE > containerRect.height || ball.y < 0) {
+                ball.dy *= -1; 
+            }
+
+            // Apply new position
+            const ballElement = document.getElementById(ball.id);
+            if (ballElement) {
+                ballElement.style.left = ball.x + 'px';
+                ballElement.style.top = ball.y + 'px';
+            }
+        }
+
+        function animateBalls() {
+            const container = document.getElementById('bouncing-balls-area');
+            // If the user leaves the page before the animation starts, stop
+            if (!container || document.getElementById('f1-gift').classList.contains('hidden')) return; 
+
+            const containerRect = container.getBoundingClientRect();
+            
+            BALLS.forEach(ball => {
+                updateBallPosition(ball, containerRect);
+            });
+
+            animationFrameId = requestAnimationFrame(animateBalls);
+        }
+
+        function startBouncingBalls() {
+            // Reset positions
+            BALLS.forEach(ball => {
+                ball.x = Math.random() * 50 + 50; 
+                ball.y = Math.random() * 50 + 50;
+            });
+
+            animateBalls();
+        }
+    </script>
+
+</body>
+</html>
